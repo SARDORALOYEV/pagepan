@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>pagepan demo</title>
+<style>
+  * { box-sizing: border-box; margin: 0 }
+  body { font: 20px/1.5 system-ui, sans-serif; color: #15161a; background: #f6f6f4 }
+  header { position: sticky; top: 0; padding: 22px 6vw; background: #15161a; color: #fff; font-weight: 600 }
+  section { min-height: 100vh; padding: 12vh 6vw; display: grid; align-content: center; gap: 28px }
+  h1, h2 { font-size: clamp(44px, 8vw, 132px); line-height: 1; letter-spacing: -.04em; max-width: 12ch }
+  p { max-width: 46ch; font-size: clamp(18px, 1.6vw, 28px) }
+  .a { background: #ffd84d } .b { background: #0e6b4b; color: #fff } .c { background: #ff7a59 } .d { background: #2438c9; color: #fff }
+  .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px }
+  .row div { height: 30vh; border-radius: 20px; background: #ffffff33; border: 2px solid currentColor }
+</style>
+<header>pagepan</header>
+<section class="a"><h1>One page. One command.</h1><p>This demo has full-height sections and a sticky header.</p></section>
+<section class="b"><h2>Smooth from top to bottom</h2><div class="row"><div></div><div></div><div></div></div></section>
+<section class="c"><h2>Sharp text, small files</h2><p>Every frame is cut from one still capture of the page.</p></section>
+<section class="d"><h2>The end</h2><p>Now try it on your own site.</p></section>
+</html>

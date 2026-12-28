@@ -1,0 +1,14 @@
+{
+  "name": "pagepan",
+  "version": "0.1.0",
+  "description": "Turn any web page into a smooth scrolling MP4 or GIF with one command. No npm dependencies.",
+  "type": "module",
+  "bin": { "pagepan": "bin/pagepan.mjs" },
+  "files": ["bin", "src"],
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["scroll", "video", "gif", "screenshot", "website", "recorder", "ffmpeg", "chrome", "cli", "portfolio"],
+  "author": "Sardor Aloyev (https://sardoruz.vercel.app)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/SARDORALOYEV/pagepan.git" }
+}
