@@ -5,7 +5,7 @@ Turn any web page into a smooth scrolling MP4 or GIF with one command.
 ![A demo page scrolling from top to bottom](examples/demo.gif)
 
 ```bash
-pagepan https://example.com --gif
+npx pagepan https://example.com --gif
 ```
 
 - **Smooth:** the scroll eases in and out
@@ -18,7 +18,11 @@ pagepan https://example.com --gif
 You need [Node.js 22+](https://nodejs.org), [ffmpeg](https://ffmpeg.org/download.html) and Chrome, Edge or Chromium.
 
 ```bash
-npm install -g github:SARDORALOYEV/pagepan
+# Try it without installing
+npx pagepan https://example.com
+
+# Or install it
+npm install -g pagepan
 ```
 
 ## Examples
