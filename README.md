@@ -57,6 +57,8 @@ Set `CHROME_PATH` or `FFMPEG_PATH` if they are not found automatically.
 2. The full page is captured as a still image.
 3. ffmpeg moves a window down that image and encodes the video.
 
+Read the story behind it: [I built a CLI that turns any web page into a smooth scrolling video](https://dev.to/sardor_aloyev/i-built-a-cli-that-turns-any-web-page-into-a-smooth-scrolling-video-3oi7).
+
 ## Limits
 
 - It records a still capture, so videos and animations on the page do not play.
